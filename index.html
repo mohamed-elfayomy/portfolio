@@ -1,0 +1,388 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>محمد الفيومي </title>
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;600;800&display=swap" rel="stylesheet">
+</style>
+
+</head>
+<body>
+
+<div class="bg-circles">
+    <span></span>
+    <span></span>
+    <span></span>
+    <span></span>
+    <span></span>
+    <span></span>
+</div>
+
+<div class="sidebar" id="sidebar">
+    <a href="#home">الرئيسية</a>
+    <a href="#skills">مهاراتي</a>
+    <a href="#services">خدماتي</a>
+    <a href="#projects">المشاريع</a>
+    <a href="#contact">التواصل</a>
+</div>
+
+
+<div id="contactMenu" class="contact-menu">
+    <a href="https://wa.me/201220611404" target="_blank">WhatsApp</a>
+    <a href="mailto:mohamedelfayomy01@gmail.com">Email</a>
+</div>
+
+<div class="container">
+
+<nav>
+    <div class="logo glow-name">محمد الفيومي</div>
+ <div class="menu-toggle" onclick="toggleSidebar()">☰</div>
+
+    <ul>
+        <li><a href="#home">الرئيسية</a></li>
+        <li><a href="#services">خدماتي</a></li>
+        <li><a href="#skills">مهاراتي</a></li>
+        <li><a href="#projects">المشاريع</a></li>
+        <li><a href="#contact">التواصل</a></li>
+    </ul>
+
+    <button class="btn" onclick="toggleContactMenu()">
+        للتواصل معي
+    </button>
+</nav>
+
+<!-- HERO -->
+<div class="hero" id="home" data-aos="fade-up">
+
+    <div class="glow"></div>
+
+    <img src="profile-image.png"
+         alt="محمد الفيومي"
+         data-aos="fade-left">
+
+    <div class="hero-text" data-aos="fade-right">
+
+      <h1 class="glow-name">
+   <span>مـــحـــمـــد</span>
+   <span>الــفـيــومــــي</span>
+</h1>
+        <p>    أنا <span id="typed"></span>
+        </p>
+
+
+        
+        <div class="hero-buttons">
+            <button class="btn" onclick="toggleContactMenu()">
+                تواصل معي
+            </button>
+        </div>
+
+    </div>
+
+</div>
+
+<div class="section reveal" id="about">
+  <h2>عنّي</h2>
+
+  <p class="about-text">
+    أنا مطور واجهات أمامية (Front-End Developer) متخصص في بناء مواقع حديثة
+    بتجربة مستخدم سلسة وتصميمات عصرية. بستخدم HTML, CSS, JavaScript
+    ودايمًا بحاول أحوّل الأفكار لتجربة ويب احترافية وسريعة.
+  </p>
+</div>
+
+
+<!-- SKILLS -->
+ <div class="section" id="skills">
+    <h2>مهاراتي</h2>
+
+    <p>
+        مهاراتي (Radar)
+    </p>
+
+    <div class="radar-box">
+        <canvas id="radarChart" width="350" height="350"></canvas>
+    </div>
+
+    <div class="skills">
+
+        <div class="skill">
+            <div class="skill-name">التصميم</div>
+            <div class="bar">
+                <span data-width="87%"></span>
+            </div>
+            <div class="percent">0%</div>
+        </div>
+
+        <div class="skill">
+            <div class="skill-name">تطوير مواقع الويب</div>
+            <div class="bar">
+                <span data-width="90%"></span>
+            </div>
+            <div class="percent">0%</div>
+        </div>
+
+        <div class="skill">
+            <div class="skill-name">تصميم مواقع الويب</div>
+            <div class="bar">
+                <span data-width="90%"></span>
+            </div>
+            <div class="percent">0%</div>
+        </div>
+
+        <div class="skill">
+            <div class="skill-name">تصميم واجهات المستخدم</div>
+            <div class="bar">
+                <span data-width="94%"></span>
+            </div>
+            <div class="percent">0%</div>
+        </div>
+
+    </div>
+</div>
+<!-- SERVICES -->
+
+<div class="section" id="services">
+    <h2>خدماتي</h2>
+    <div class="services">
+
+        <div class="service" >
+
+            <h3>UI/UX Design</h3>
+
+            <img src="service-1.jpg"
+                 alt="UI Design">
+
+        </div>
+
+        <div class="service" >
+
+            <h3>Web Design</h3>
+
+            <img src="service-2.jpg"
+                 alt="Web Design">
+
+        </div>
+
+        <div class="service" >
+
+            <h3>Website Development</h3>
+
+            <img src="service-3.jpg"
+                 alt="Development">
+
+        </div>
+
+    </div>
+</div>
+<!-- PROJECTS SECTION -->
+
+<div class="section" id="projects">
+
+<h2>المشاريع</h2>
+
+<div class="projects">
+
+    <!-- ===================== -->
+    <!-- PROJECT 1 -->
+    <!-- ===================== -->
+
+    <div class="project">
+        <img src="project-1.jpg" alt="Moon Cafe Website">
+
+        <div class="project-content">
+            <h3>Moon Cafe Website</h3>
+            <p>Modern responsive cafe website with smooth animations and elegant UI.</p>
+
+            <div class="project-tags">
+                <span>HTML</span>
+                <span>CSS</span>
+                <span>JavaScript</span>
+            </div>
+
+            <a href="https://mooncafe1.netlify.app/" target="_blank" class="btn">
+               عرض المشروع
+            </a>
+        </div>
+    </div>
+
+    <!-- ===================== -->
+    <!-- PROJECT 2 -->
+    <!-- ===================== -->
+
+    <div class="project">
+        <img src="project-2.jpg" alt="ElQemma Platform">
+
+        <div class="project-content">
+            <h3>ElQemma Platform</h3>
+            <p>Modern educational platform with responsive UI.</p>
+
+            <div class="project-tags">
+                <span>HTML</span>
+                <span>CSS</span>
+                <span>JavaScript</span>
+            </div>
+
+            <a href="https://elqemmacenter.netlify.app/" target="_blank" class="btn">
+                عرض المشروع
+            </a>
+        </div>
+    </div>
+
+    <!-- ===================== -->
+    <!-- PROJECT 3 (HIDDEN TEMPLATE) -->
+    <!-- ===================== -->
+
+    
+    <div class="project">
+        <img src="project-3.jpg" alt="el-huda Website">
+
+        <div class="project-content">
+            <h3>el-huda-cente</h3>
+            <p>Full responsive online store with cart system and checkout flow.</p>
+
+            <div class="project-tags">
+                <span>HTML</span>
+                <span>CSS</span>
+                <span>JavaScript</span>
+                <span>firebase</span>
+            </div>
+
+            <a href="https://el-huda-center.netlify.app/" target="_blank" class="btn">
+               عرض  المشروع
+            </a>
+        </div>
+    </div>
+
+    <!-- ===================== -->
+    <!-- PROJECT 4 (HIDDEN TEMPLATE) -->
+    <!-- ===================== -->
+
+    <!-- 
+    <div class="project">
+        <img src="project-4.jpg" alt="Portfolio Website">
+
+        <div class="project-content">
+            <h3>Creative Portfolio</h3>
+            <p>Modern animated portfolio with futuristic UI and smooth scroll effects.</p>
+
+            <div class="project-tags">
+                <span>HTML</span>
+                <span>CSS</span>
+                <span>JavaScript</span>
+            </div>
+
+            <a href="#" target="_blank" class="btn">
+                View Project
+            </a>
+        </div>
+    </div>
+ 
+
+    <!-- ===================== -->
+    <!-- PROJECT 5 (HIDDEN TEMPLATE) -->
+    <!-- ===================== -->
+
+    <!--
+    <div class="project">
+        <img src="project-5.jpg" alt="Dashboard UI">
+
+        <div class="project-content">
+            <h3>Admin Dashboard</h3>
+            <p>Analytics dashboard with charts, tables and dark mode UI.</p>
+
+            <div class="project-tags">
+                <span>React</span>
+                <span>Chart.js</span>
+                <span>API</span>
+            </div>
+
+            <a href="#" target="_blank" class="btn">
+                View Project
+            </a>
+        </div>
+    </div>
+    -->
+
+    <!-- ===================== -->
+    <!-- PROJECT 6 (HIDDEN TEMPLATE) -->
+    <!-- ===================== -->
+
+    <!--
+    <div class="project">
+        <img src="project-6.jpg" alt="Landing Page">
+
+        <div class="project-content">
+            <h3>Startup Landing Page</h3>
+            <p>High conversion landing page with modern UI/UX design.</p>
+
+            <div class="project-tags">
+                <span>HTML</span>
+                <span>CSS</span>
+                <span>Animation</span>
+            </div>
+
+            <a href="#" target="_blank" class="btn">
+                View Project
+            </a>
+        </div>
+    </div>
+    -->
+
+</div>
+</div>
+<!-- CONTACT -->
+<div class="section" id="contact">
+
+    <h2>تواصل معي</h2>
+    <p style="margin-bottom:30px; opacity:.8;">
+      يمكنك التواصل معي عن طريق
+    </p>
+
+    <div class="services">
+
+        <!-- Facebook -->
+        <div class="service">
+            <a href="https://www.facebook.com/elfayomy12" target="_blank" class="btn">
+                <i class="fab fa-facebook-f"></i> فيسبوك
+            </a>
+        </div>
+
+        <!-- WhatsApp -->
+        <div class="service">
+            <a href="https://wa.me/201220611404" target="_blank" class="btn">
+                <i class="fab fa-whatsapp"></i> واتساب
+            </a>
+        </div>
+
+        <!-- Instagram -->
+        <div class="service">
+            <a href="https://www.instagram.com/elfayomy12" target="_blank" class="btn">
+                <i class="fab fa-instagram"></i> انستجرام
+            </a>
+        </div>
+
+        <!-- Email -->
+        <div class="service">
+            <a href="mailto:mohamedelfayomy01@gmail.com" class="btn">
+                <i class="fas fa-envelope"></i> الايميل
+            </a>
+        </div>
+
+    </div>
+</div>
+<footer>
+    <p>© 2026 <span class="glow-name">MOHAMED ELFAYOMY</span></p>
+    <p><span id="footer-typed"></span></p>
+</footer>
+
+<!-- TYPED JS -->
+<script src="https://cdn.jsdelivr.net/npm/typed.js@2.0.12"></script>
+
+<script src="script.js"></script>
+
+</body>
