@@ -1,25 +1,23 @@
 @font-face {
     font-family: 'ThmanyahSans';
-    src: url('./ThmanyahSans-Regular.woff2') format('woff2');
+    src: url('./thmanyahsans-Regular.woff2') format('woff2');
     font-weight: 400;
+    font-style: normal;
 }
 
 @font-face {
     font-family: 'ThmanyahSans';
-    src: url('./ThmanyahSans-Bold.woff2') format('woff2');
+    src: url('./thmanyahsans-Bold.woff2') format('woff2');
     font-weight: 700;
+    font-style: normal;
 }
-
-
 
 * {
     margin: 0;
     padding: 0;
     box-sizing: border-box;
-
     font-family: 'ThmanyahSans', sans-serif;
 }
-
 
 h1, h2, h3, .glow-name {
     font-weight: 700;
